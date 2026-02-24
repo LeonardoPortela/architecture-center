@@ -190,5 +190,13 @@
     "thumbnailLink": "https://architecture.learning.sap.com/artifacts/thumbnails/embodied-ai-agents.svg",
     "acLink": "https://architecture.learning.sap.com/docs/ref-arch/083f2d968e",
     "shortDescription": "Embodied AI agents extend digital workflows into the physical world, enabling cognitive robots to adapt to changing business needs. SAP's vendor-agnostic approach leverages business semantics, contextual reasoning, and multi-agent interoperability, with Joule as the robotics interface."
+  },
+  {
+    "id": "ra0028",
+    "name": "SAP SuccessFactors Suite",
+    "drawioLink": "PLACEHOLDER:successfactors.module.integration.drawio",
+    "thumbnailLink": "https://architecture.learning.sap.com/artifacts/thumbnails/sap-successfactors-suite.svg",
+    "acLink": "https://architecture.learning.sap.com/docs/ref-arch/5Hlvofqg",
+    "shortDescription": "Overview of the SAP SuccessFactors modules and how data flows between them"
   }
 ]
